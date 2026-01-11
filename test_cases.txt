@@ -1,0 +1,11 @@
+Test Case 1:
+Input: Name=Akhand, Marks=98
+Output: Grade B, Excellent message
+
+Test Case 2:
+Input: Name=Rahul, Marks=84
+Output: Grade A, Very Good message
+
+Test Case 3:
+Input: Marks = -5
+Output: Invalid input message
